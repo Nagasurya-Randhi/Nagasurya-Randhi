@@ -1,10 +1,13 @@
-# Nagasurya Randhi — AI/ML Researcher
+# Nagasurya Randhi — AI/ML Researcher ✨
 
 Hi there 👋
 
 I'm **Nagasurya Randhi**, a research-focused Machine Learning Engineer passionate about **Federated Learning**, **Continual Learning**, and **Computer Vision**.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Nagasurya-Randhi&color=blue)
+![GitHub Followers](https://img.shields.io/github/followers/Nagasurya-Randhi?label=Followers&style=social)
+![GitHub Stars](https://img.shields.io/github/stars/Nagasurya-Randhi?affiliations=OWNER&style=social)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nagasurya-Randhi&layout=compact&theme=radical)
 
 ---
 
@@ -23,6 +26,8 @@ I'm **Nagasurya Randhi**, a research-focused Machine Learning Engineer passionat
 - 🥉 4th — RootAccess CTF (Inter-University)
 - 📈 Kaggle — Vesuvius Ink Detection (Top 11%)
 - 💡 Core Member — CodeIIEST-ML Chapter (Mentor)
+
+![Trophy Stats](https://github-profile-trophy.vercel.app/?username=Nagasurya-Randhi&theme=onedark&margin-w=8&margin-h=8&column=7)
 
 ---
 
@@ -44,6 +49,9 @@ I'm **Nagasurya Randhi**, a research-focused Machine Learning Engineer passionat
 - **[SpeechSync — Video to Text Transcription](https://github.com/Nagasurya-Randhi/SpeechSync)**
 - More on [GitHub Repos](https://github.com/Nagasurya-Randhi)
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nagasurya-Randhi&show_icons=true&theme=radical)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Nagasurya-Randhi&theme=radical)
+
 ---
 
 ## 📫 Connect with Me
@@ -54,3 +62,4 @@ I'm **Nagasurya Randhi**, a research-focused Machine Learning Engineer passionat
 ---
 
 *Generated with ❤️ using [GPRM](https://gprm.itsvg.in)*
+
