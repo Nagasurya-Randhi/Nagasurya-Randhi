@@ -44,7 +44,7 @@ I'm **Nagasurya Randhi**, a research-focused Machine Learning Engineer passionat
 ## 📌 Featured Projects
 - **[FedMV — Multivariate Edge Workload Forecasting](https://github.com/Nagasurya-Randhi/FL-Azure)**
 - **C-FLAG — Continual Federated Learning**
-- **Real-Time Scene Graph Generation (YOLO + Relation Modeling)**
+- **[Real-Time Scene Graph Generation (YOLO + Relation Modeling](https://github.com/Nagasurya-Randhi/Understanding-image-scenes-using-Neural-Networks)**
 - **[Visual Question Answering — Stacked Attention](https://github.com/Nagasurya-Randhi/Visual-Question-Answering-Using-Stacked-Attention-Networks)**
 - **[SpeechSync — Video to Text Transcription](https://github.com/Nagasurya-Randhi/SpeechSync)**
 - More on [GitHub Repos](https://github.com/Nagasurya-Randhi)
